@@ -2,9 +2,9 @@
   "use strict";
 
   const plans = {
-    starter: { name: "Starter", price: 349, image: "starter.jpg" },
-    pro: { name: "Pro", price: 549, image: "pro.jpg" },
-    elite: { name: "Elite", price: 849, image: "elite.jpg" }
+    starter: { name: "Starter", price: 349, image: "Starter.jpg" },
+    pro: { name: "Pro", price: 549, image: "Pro.jpg" },
+    elite: { name: "Elite", price: 849, image: "Elite.jpg" }
   };
 
   const params = new URLSearchParams(window.location.search);
