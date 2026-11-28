@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080807">
+  <meta name="description" content="Complete your TradeMind AI plan payment using UPI.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>TradeMind AI — Payment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="payment-page">
+    <a class="back-link" href="index.html">← Back to plans</a>
+    <section class="payment-card">
+      <header class="brand"><span class="brand-icon">T</span><span>TradeMind <b>AI</b></span></header>
+      <p class="eyebrow">UPI PAYMENT</p>
+      <h1 id="plan-name">Starter</h1>
+      <p class="payment-amount" id="plan-amount">₹349</p>
+
+      <div class="qr-area">
+        <img id="qr-image" src="images/starter.jpg" alt="UPI QR code for the selected TradeMind AI plan">
+        <span id="qr-placeholder" class="hidden">ADD YOUR REAL UPI QR</span>
+      </div>
+      <p class="scan-note">Scan the QR code with any UPI app to pay.</p>
+
+      <form id="utr-form" novalidate>
+        <label for="utr">UTR / Transaction ID</label>
+        <input id="utr" name="utr" type="text" inputmode="numeric" pattern="[0-9]{12}" maxlength="12"
+               autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Enter 12-digit UTR"
+               aria-describedby="utr-help error" required>
+        <p class="field-hint" id="utr-help">Enter the 12-digit transaction reference shown in your UPI app.</p>
+        <p class="error" id="error" role="alert" aria-live="polite"></p>
+        <button type="submit" class="choose-button submit-button" id="submit-button">Submit on WhatsApp <span>↗</span></button>
+      </form>
+      <p class="fine-print">Your payment will be checked manually. Submitting this form does not mean payment is verified.</p>
+    </section>
+  </main>
+  <script src="payment.js"></script>
+</body>
+</html>

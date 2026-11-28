@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080807">
+  <meta name="description" content="Choose your TradeMind AI plan: Starter, Pro or Elite.">
+  <meta name="robots" content="index,follow">
+  <title>TradeMind AI — Choose Your Plan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="plans-page">
+    <header class="brand"><span class="brand-icon" aria-hidden="true">T</span><span>TradeMind <b>AI</b></span></header>
+    <section class="intro">
+      <p class="eyebrow">TRADING, MADE CLEARER</p>
+      <h1>Choose your plan</h1>
+      <p class="subheading">Select the access that fits your trading journey.</p>
+    </section>
+
+    <section class="plan-grid" aria-label="Available plans">
+      <article class="plan-card">
+        <p class="plan-label">01 · START</p>
+        <h2>Starter</h2>
+        <p class="description">The essentials to build your trading foundation.</p>
+        <p class="price">₹349 <span>one-time</span></p>
+        <a class="choose-button" aria-label="Choose the Starter plan for ₹349" href="payment.html?plan=starter">Choose Starter <span>→</span></a>
+      </article>
+
+      <article class="plan-card featured">
+        <p class="plan-label">02 · ADVANCED</p>
+        <h2>Pro</h2>
+        <p class="description">More tools to analyse and improve your process.</p>
+        <p class="price">₹549 <span>one-time</span></p>
+        <a class="choose-button" aria-label="Choose the Pro plan for ₹549" href="payment.html?plan=pro">Choose Pro <span>→</span></a>
+      </article>
+
+      <article class="plan-card">
+        <p class="plan-label">03 · ELITE</p>
+        <h2>Elite</h2>
+        <p class="description">An expanded workspace for experienced traders.</p>
+        <p class="price">₹849 <span>one-time</span></p>
+        <a class="choose-button" aria-label="Choose the Elite plan for ₹849" href="payment.html?plan=elite">Choose Elite <span>→</span></a>
+      </article>
+    </section>
+    <footer>© <span id="year"></span> TradeMind AI</footer>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
